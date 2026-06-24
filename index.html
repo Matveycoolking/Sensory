@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сенсориум - детский центр развития</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="header">
+      <a class="logo" href="#" aria-label="Сенсориум">
+        <img src="assets/logo.png" alt="Сенсориум">
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about">О центре</a>
+        <a href="#groups">Занятия и группы</a>
+        <a href="#method">Методика</a>
+        <a href="#specialists">Специалисты</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#prices">Цены</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="phone">
+        <span class="phone-icon"></span>
+        <div>
+          <strong>+7 (909) 540-27-15</strong>
+          <small>Ежедневно 9:00-20:00</small>
+        </div>
+        <button class="call-btn" aria-label="Позвонить">Записаться</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-copy">
+          <div class="crumbs">Сенсорная комната <span></span> Малые группы <span></span> Томск</div>
+          <h1>Бережно развиваем малышей через <span class="pink">игру,</span> <span class="aqua">движение</span> и <span class="green">сенсорику</span></h1>
+          <p>Авторская методика педагога-психолога помогает детям расслабиться, развить речь, моторику и уверенность в себе. Особенно полезно для активных и детей с задержкой речи.</p>
+          <div class="hero-actions">
+            <a class="btn btn-pink" href="#contacts">Записаться на пробное занятие</a>
+            <a class="btn btn-light" href="#groups">Подобрать группу по возрасту</a>
+          </div>
+        </div>
+        <div class="hero-media" role="img" aria-label="Педагог играет с малышом в сенсорной комнате">
+          <video src="hf_20260624_092622_8e14fdca-bb2e-4e99-9a3f-2e44adb314bd.mp4" poster="assets/hero.png" autoplay muted loop playsinline preload="auto" oncanplay="this.play()"></video>
+          <div class="gift-card">
+            <div class="gift-icon"></div>
+            <strong>Подарок</strong>
+            <span>чек-лист<br>«Игры дома<br>для развития речи»<br>после пробного занятия</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits" aria-label="Быстрый подбор формата">
+        <div class="benefits-intro">
+          <span>Быстрый подбор</span>
+          <h2>Не знаете, с чего начать?</h2>
+          <p>Выберите возраст ниже или оставьте заявку. Мы подскажем формат занятия, группу и удобное время.</p>
+          <a class="mini-cta" href="#groups">Подобрать направление</a>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-item green-accent"><img src="assets/benefit-group.png" alt=""><b>Группа по возрасту</b><span>малыши занимаются в комфортном темпе</span></article>
+          <article class="benefit-item aqua-accent"><img src="assets/benefit-diagnostics.png" alt=""><b>Мягкая диагностика</b><span>педагог смотрит речь, моторику и адаптацию</span></article>
+          <article class="benefit-item yellow-accent"><img src="assets/benefit-trial.png" alt=""><b>Пробное занятие</b><span>можно прийти без абонемента, от 200 ₽</span></article>
+          <article class="benefit-item pink-accent"><img src="assets/benefit-home.png" alt=""><b>Рекомендации домой</b><span>после занятия понятно, что делать дальше</span></article>
+        </div>
+      </section>
+
+      <section class="age-section" id="groups">
+        <div class="section-title">
+          <h2>Выберите возраст<br>или направление</h2>
+          <div class="scribble"></div>
+        </div>
+        <div class="age-grid">
+          <a class="age-card lime" href="#contacts" aria-label="Записаться на направление 9 мес - 1 год">
+            <h3>9 мес - 1 год</h3>
+            <img src="assets/age-photo-1.png" alt="">
+            <p>Первые открытия, сенсорика и связь с мамой</p>
+          </a>
+          <a class="age-card peach" href="#contacts" aria-label="Записаться на направление 1 - 1,5 года">
+            <h3>1 - 1,5 года</h3>
+            <img src="assets/age-photo-2.png" alt="">
+            <p>Развитие движений, речи и самостоятельности</p>
+          </a>
+          <a class="age-card rose" href="#contacts" aria-label="Записаться на направление 1,5 - 2 года">
+            <h3>1,5 - 2 года</h3>
+            <img src="assets/age-photo-3.png" alt="">
+            <p>Сенсорные игры, моторика, речь</p>
+          </a>
+          <a class="age-card cyan" href="#contacts" aria-label="Записаться на направление 2 - 3 года">
+            <h3>2 - 3 года</h3>
+            <img src="assets/age-photo-4.png" alt="">
+            <p>Социализация, творчество, речь</p>
+          </a>
+          <a class="age-card violet" href="#contacts" aria-label="Записаться к логопеду">
+            <h3>Логопед</h3>
+            <img src="assets/age-photo-5.png" alt="">
+            <p>Запуск речи, постановка звуков, словарь</p>
+          </a>
+          <a class="age-card honey" href="#contacts" aria-label="Записаться на музыку и движение">
+            <h3>Музыка<br>и движение</h3>
+            <img src="assets/age-photo-6.png" alt="">
+            <p>Ритм, координация, эмоции и творчество</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="process" id="method">
+        <div class="process-main">
+          <div class="process-head">
+            <span>60 минут в спокойном темпе</span>
+            <h2>Как проходят занятия</h2>
+            <p>Каждая встреча построена как мягкий маршрут: ребенок успевает включиться, попробовать сенсорные материалы, подвигаться и спокойно завершить занятие.</p>
+          </div>
+          <div class="steps">
+            <article class="step"><mark>1</mark><div><b>Включаемся в занятие</b><small>5-10 минут</small><p>Здороваемся, делаем мягкую разминку и дыхательные упражнения, чтобы ребенку было спокойно начать.</p></div><img class="step-art relax" src="assets/process-warmup.png" alt=""></article>
+            <article class="step"><mark>2</mark><div><b>Исследуем сенсорику</b><small>20 минут</small><p>Играем с фактурами, светом, водой, крупами и безопасными материалами, развивая внимание и речь.</p></div><img class="step-art bucket" src="assets/process-sensory.png" alt=""></article>
+            <article class="step"><mark>3</mark><div><b>Двигаемся и творим</b><small>20 минут</small><p>Тренируем координацию, мелкую моторику, воображение и первые навыки общения через игру.</p></div><img class="step-art hands" src="assets/process-creative.png" alt=""></article>
+            <article class="step"><mark>4</mark><div><b>Завершаем без спешки</b><small>5-10 минут</small><p>Слушаем спокойную музыку, собираем впечатления и даем родителям короткие рекомендации.</p></div><img class="step-art moon" src="assets/process-calm.png" alt=""></article>
+          </div>
+        </div>
+        <aside class="why-card">
+          <span>Что получает ребенок</span>
+          <h3>Не просто игра, а понятная развивающая среда</h3>
+          <ul>
+            <li>мягкая адаптация к группе и педагогу</li>
+            <li>развитие речи, моторики и координации</li>
+            <li>больше самостоятельности и уверенности</li>
+            <li>понятные рекомендации для занятий дома</li>
+          </ul>
+          <a href="#contacts">Записаться на пробное занятие</a>
+        </aside>
+      </section>
+
+      <section class="prices" id="prices">
+        <div class="section-title compact">
+          <h2>Прозрачные цены</h2>
+          <p>Без скрытых платежей</p>
+        </div>
+        <div class="price-grid">
+          <article class="price-card green-card"><b>Пробное занятие</b><span>первое знакомство</span><strong>200 ₽</strong><ul><li>Знакомство с педагогом</li><li>Диагностика</li><li>Рекомендации</li></ul><a href="#contacts">Записаться</a></article>
+          <article class="price-card yellow-card"><b>Разовое занятие</b><span>60 минут</span><strong>500 ₽</strong><ul><li>Все материалы включены</li><li>Малые группы</li><li>Сенсорная комната</li></ul><a href="#contacts">Записаться</a></article>
+          <article class="price-card pink-card"><b>Индивидуальное занятие</b><span>с логопедом</span><strong>450 ₽</strong><ul><li>Индивидуальный подход</li><li>Постановка звуков</li><li>Развитие речи</li></ul><a href="#contacts">Записаться</a></article>
+          <article class="price-card blue-card"><b>Абонемент 8 занятий</b><span>выгоднее</span><strong>3000 ₽</strong><ul><li>Экономия 1000 ₽</li><li>Фиксированное расписание</li><li>Приоритет в записи</li></ul><a href="#contacts">Записаться</a></article>
+          <aside class="trial-card">
+            <h3>Попробуйте выгодно!</h3>
+            <p>Пробное занятие от <b>200 ₽</b> - лучший способ познакомиться с центром и педагогом.</p>
+            <div><i></i><span><b>Подарок:</b> чек-лист «Игры дома для развития речи»</span></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="specialists" id="specialists">
+        <h2>Наши специалисты</h2>
+        <div class="specialist-grid">
+          <article><img src="assets/spec-1.png" alt=""><div><b>Анна Сергеевна</b><span>Педагог-психолог, основатель центра</span><p>Опыт более 8 лет. Автор методики сенсорного развития.</p></div><i></i></article>
+          <article><img src="assets/spec-2.png" alt=""><div><b>Ольга Игоревна</b><span>Логопед</span><p>Запуск речи, постановка звуков, развитие речи и словаря.</p></div><i></i></article>
+          <article><img src="assets/spec-3.png" alt=""><div><b>Мария Андреевна</b><span>Педагог раннего развития</span><p>Развитие моторики, сенсорики и навыков общения.</p></div><i></i></article>
+          <article><img src="assets/spec-4.png" alt=""><div><b>Дарья Николаевна</b><span>Музыкальный руководитель</span><p>Музыка, ритм, движение для гармоничного развития.</p></div><i></i></article>
+        </div>
+      </section>
+
+      <section class="reviews-faq">
+        <div class="reviews" id="reviews">
+          <div class="row-title"><h2>Отзывы родителей</h2><a href="#">Смотреть все отзывы</a></div>
+          <div class="review-grid">
+            <article><img src="assets/review-avatar-1.png" alt=""><b>Екатерина и Миша, 2 года</b><span>★★★★★</span><p>Сын стал спокойнее, лучше говорит и с удовольствием идет на занятия. Очень нравится сенсорная комната!</p></article>
+            <article><img src="assets/review-avatar-2.png" alt=""><b>Анастасия и София, 1,5 года</b><span>★★★★★</span><p>Прекрасные педагоги, теплая атмосфера и заметный результат уже через несколько занятий.</p></article>
+            <article><img src="assets/review-avatar-3.png" alt=""><b>Ирина и Лёша, 2,8 года</b><span>★★★★★</span><p>Логопед помог нам запустить речь. Спасибо за терпение и индивидуальный подход.</p></article>
+          </div>
+        </div>
+        <div class="faq" id="faq">
+          <h2>Частые вопросы</h2>
+          <details><summary>С какого возраста можно заниматься?</summary><p>С 9 месяцев. Группу подбираем по возрасту и задачам ребенка.</p></details>
+          <details><summary>Как проходит пробное занятие?</summary><p>Педагог знакомится с ребенком, проводит мягкую диагностику и дает рекомендации.</p></details>
+          <details><summary>Нужно ли присутствие родителей?</summary><p>Для малышей до 2 лет присутствие родителя обычно помогает адаптации.</p></details>
+          <details><summary>Что взять с собой на занятие?</summary><p>Удобную одежду, сменную обувь и хорошее настроение.</p></details>
+        </div>
+      </section>
+
+      <section class="contacts" id="contacts">
+        <div class="contact-panel">
+          <h2>Ждём вас в «Сенсориуме»!</h2>
+          <p><i></i> Томск, ул. 79 Гвардейской Дивизии, 27а</p>
+          <p><i></i> +7 (909) 540-27-15</p>
+          <p><i></i> Ежедневно 9:00-20:00</p>
+          <div class="socials"><a>VK</a><a>WA</a><a>TG</a></div>
+          <div class="contact-actions">
+            <a class="btn btn-pink" href="#">Записаться на пробное занятие</a>
+            <a class="btn btn-light" href="#groups">Подобрать группу по возрасту</a>
+          </div>
+        </div>
+        <div class="map">
+          <iframe
+            src="https://yandex.ru/map-widget/v1/?text=%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%2C%20%D1%83%D0%BB.%2079%20%D0%93%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%94%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D0%B8%2C%2027%D0%B0&z=16"
+            title="Карта: Томск, ул. 79 Гвардейской Дивизии, 27а"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+          <div class="map-card">
+            <strong>ул. 79 Гвардейской Дивизии, 27а</strong>
+            <span>Томск, ориентир для пробного занятия</span>
+            <a href="https://yandex.ru/maps/?text=%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%2C%20%D1%83%D0%BB.%2079%20%D0%93%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%94%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D0%B8%2C%2027%D0%B0" target="_blank" rel="noopener">Построить маршрут</a>
+          </div>
+        </div>
+        <div class="sensory-note">
+          <h2>Почему сенсорная комната<br>так важна?</h2>
+          <ul>
+            <li>Помогает расслабиться и снять напряжение</li>
+            <li>Развивает сенсорные системы и речь</li>
+            <li>Поддерживает развитие моторики и координации</li>
+            <li>Формирует уверенность и самостоятельность</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2024 Детский центр развития «Сенсориум», Томск</span>
+      <a href="#">Политика конфиденциальности</a>
+      <a href="#">Договор оферты</a>
+      <span>Разработка сайта — ♥</span>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
